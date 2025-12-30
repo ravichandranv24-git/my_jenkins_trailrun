@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-29T16:37:43 IST" name="Suite" finished-at="2025-12-29T16:40:20 IST" duration-ms="157040">
+    <groups>
+      <group name="smoke">
+        <method signature="CreateOpportunitiesTest.CreateOpportunitiesTest()[pri:0, instance:Opportunities.CreateOpportunitiesTest@689604d9]" name="CreateOpportunitiesTest" class="Opportunities.CreateOpportunitiesTest"/>
+        <method signature="ContactwithMadatoryFieldsTest.ContactwithMadatoryFieldsTest()[pri:0, instance:contact.ContactwithMadatoryFieldsTest@3349e9bb]" name="ContactwithMadatoryFieldsTest" class="contact.ContactwithMadatoryFieldsTest"/>
+        <method signature="CreateOrgAdCotactInOeTest.CreateOrgAdCotactInOeTest()[pri:0, instance:contact.CreateOrgAdCotactInOeTest@55b699ef]" name="CreateOrgAdCotactInOeTest" class="contact.CreateOrgAdCotactInOeTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-12-29T16:37:43 IST" name="Test" finished-at="2025-12-29T16:40:20 IST" duration-ms="157040">
+      <class name="Opportunities.CreateOpportunitiesTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:Opportunities.CreateOpportunitiesTest@689604d9]" started-at="2025-12-29T16:40:02 IST" name="launchBrowser" finished-at="2025-12-29T16:40:04 IST" duration-ms="2468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="LoginToApp()[pri:0, instance:Opportunities.CreateOpportunitiesTest@689604d9]" started-at="2025-12-29T16:40:04 IST" name="LoginToApp" finished-at="2025-12-29T16:40:05 IST" duration-ms="322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginToApp -->
+        <test-method signature="CreateOpportunitiesTest()[pri:0, instance:Opportunities.CreateOpportunitiesTest@689604d9]" started-at="2025-12-29T16:40:05 IST" name="CreateOpportunitiesTest" finished-at="2025-12-29T16:40:17 IST" duration-ms="12040" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at Opportunities.CreateOpportunitiesTest.CreateOpportunitiesTest(CreateOpportunitiesTest.java:96)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateOpportunitiesTest -->
+        <test-method is-config="true" signature="LoggedOutFromApp()[pri:0, instance:Opportunities.CreateOpportunitiesTest@689604d9]" started-at="2025-12-29T16:40:17 IST" name="LoggedOutFromApp" finished-at="2025-12-29T16:40:20 IST" duration-ms="3566" status="FAIL">
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[stale element reference: stale element not found
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [41a69e8221b1cf0b28293e66e91da65d, clickElement {id=f.24C6267E5C0D5CE313256BF89A05F051.d.400623884AFBD6415365BE0330836C9C.e.279}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62797}, goog:processID: 4580, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62797/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (41a69e8221b1cf0b28293e66e91da65d)] -> xpath: //img[@src='themes/softed/images/user.PNG']]
+Session ID: 41a69e8221b1cf0b28293e66e91da65d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [41a69e8221b1cf0b28293e66e91da65d, clickElement {id=f.24C6267E5C0D5CE313256BF89A05F051.d.400623884AFBD6415365BE0330836C9C.e.279}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62797}, goog:processID: 4580, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62797/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (41a69e8221b1cf0b28293e66e91da65d)] -> xpath: //img[@src='themes/softed/images/user.PNG']]
+Session ID: 41a69e8221b1cf0b28293e66e91da65d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy18.click(Unknown Source)
+at ObjectRepo.HomePage.SiOuBt(HomePage.java:105)
+at GeericLiraries.BaseClass.LoggedOutFromApp(BaseClass.java:82)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:802)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:778)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoggedOutFromApp -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:Opportunities.CreateOpportunitiesTest@689604d9]" started-at="2025-12-29T16:40:20 IST" name="closeBrowser" finished-at="2025-12-29T16:40:20 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- Opportunities.CreateOpportunitiesTest -->
+      <class name="contact.CreateOrgAdCotactInOeTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:contact.CreateOrgAdCotactInOeTest@55b699ef]" started-at="2025-12-29T16:39:25 IST" name="launchBrowser" finished-at="2025-12-29T16:39:28 IST" duration-ms="2525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="LoginToApp()[pri:0, instance:contact.CreateOrgAdCotactInOeTest@55b699ef]" started-at="2025-12-29T16:39:28 IST" name="LoginToApp" finished-at="2025-12-29T16:39:28 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginToApp -->
+        <test-method signature="CreateOrgAdCotactInOeTest()[pri:0, instance:contact.CreateOrgAdCotactInOeTest@55b699ef]" started-at="2025-12-29T16:39:28 IST" name="CreateOrgAdCotactInOeTest" finished-at="2025-12-29T16:40:00 IST" duration-ms="31569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateOrgAdCotactInOeTest -->
+        <test-method is-config="true" signature="LoggedOutFromApp()[pri:0, instance:contact.CreateOrgAdCotactInOeTest@55b699ef]" started-at="2025-12-29T16:40:00 IST" name="LoggedOutFromApp" finished-at="2025-12-29T16:40:01 IST" duration-ms="1866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoggedOutFromApp -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:contact.CreateOrgAdCotactInOeTest@55b699ef]" started-at="2025-12-29T16:40:01 IST" name="closeBrowser" finished-at="2025-12-29T16:40:02 IST" duration-ms="389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- contact.CreateOrgAdCotactInOeTest -->
+      <class name="contact.ContactwithMadatoryFieldsTest">
+        <test-method is-config="true" signature="connectToDB()[pri:0, instance:contact.ContactwithMadatoryFieldsTest@3349e9bb]" started-at="2025-12-29T16:37:43 IST" name="connectToDB" finished-at="2025-12-29T16:37:43 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- connectToDB -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:contact.ContactwithMadatoryFieldsTest@3349e9bb]" started-at="2025-12-29T16:37:44 IST" name="launchBrowser" finished-at="2025-12-29T16:38:14 IST" duration-ms="30034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="LoginToApp()[pri:0, instance:contact.ContactwithMadatoryFieldsTest@3349e9bb]" started-at="2025-12-29T16:38:14 IST" name="LoginToApp" finished-at="2025-12-29T16:38:15 IST" duration-ms="441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginToApp -->
+        <test-method signature="ContactwithMadatoryFieldsTest()[pri:0, instance:contact.ContactwithMadatoryFieldsTest@3349e9bb]" started-at="2025-12-29T16:38:15 IST" name="ContactwithMadatoryFieldsTest" finished-at="2025-12-29T16:39:22 IST" duration-ms="67305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ContactwithMadatoryFieldsTest -->
+        <test-method is-config="true" signature="LoggedOutFromApp()[pri:0, instance:contact.ContactwithMadatoryFieldsTest@3349e9bb]" started-at="2025-12-29T16:39:22 IST" name="LoggedOutFromApp" finished-at="2025-12-29T16:39:25 IST" duration-ms="2974" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoggedOutFromApp -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:contact.ContactwithMadatoryFieldsTest@3349e9bb]" started-at="2025-12-29T16:39:25 IST" name="closeBrowser" finished-at="2025-12-29T16:39:25 IST" duration-ms="351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="DisConnectDB()[pri:0, instance:contact.ContactwithMadatoryFieldsTest@3349e9bb]" started-at="2025-12-29T16:40:21 IST" name="DisConnectDB" finished-at="2025-12-29T16:40:21 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DisConnectDB -->
+      </class> <!-- contact.ContactwithMadatoryFieldsTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

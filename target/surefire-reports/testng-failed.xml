@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" parallel="tests" name="Test(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="Opportunities.CreateOpportunitiesTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="CreateOpportunitiesTest"/>
+          <include name="LoginToApp"/>
+          <include name="connectToDB"/>
+          <include name="launchBrowser"/>
+          <include name="LoggedOutFromApp"/>
+          <include name="DisConnectDB"/>
+        </methods>
+      </class> <!-- Opportunities.CreateOpportunitiesTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

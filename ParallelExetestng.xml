@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="methods" thread-count="5" name="Suite">
+<listeners>
+<listener class-name="GeericLiraries.ListerImplemetatioClass"></listener>
+</listeners>
+  <test name="Test11">
+  <classes>
+      <class name="contact.ContactwithMadatoryFieldsTest"/>
+      <class name="contact.CreateOrgAdCotactInOeTest"/>
+   </classes>
+  </test>
+ 
+ 
+  
+  
+   <!-- Test -->
+</suite> <!-- Suite -->
